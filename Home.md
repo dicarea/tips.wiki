@@ -1,9 +1,9 @@
 ## SQL:
 
-`SELECT *`
-`FROM all_constraints`
-`WHERE r_constraint_name IN`
-   `(SELECT constraint_name`
-   `FROM all_constraints`
-   `WHERE table_name=upcase('TABLE_NAME')`
-   `);`
+`SELECT *`<br>
+`FROM all_constraints`<br>
+`WHERE r_constraint_name IN`<br>
+   `(SELECT constraint_name`<br>
+   `FROM all_constraints`<br>
+   `WHERE table_name=upcase('TABLE_NAME')`<br>
+   `);`<br>
